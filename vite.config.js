@@ -13,6 +13,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
+  assetsInclude: ["**/*.JPG", "**/*.JPEG", "**/*.PNG"],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
