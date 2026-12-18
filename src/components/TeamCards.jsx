@@ -291,11 +291,21 @@ const SecondYear = ({ activeYear , data3,setdata3 }) => {
               <div className="relative w-[320px] m-4  cursor-pointer h-[25rem] overflow-hidden border-2 border-amber-500 bg-white rounded-2xl group">
                 <div className="w-full img h-full  flex justify-center items-center flex-col   transition-all ">
                   {details.profile ? (
-                    <img
-                      src={details.profile}
-                      alt={details.name}
-                      className="h-[13rem] w-[13rem] object-cover scale-90 rounded-full border-2 border-amber-500 shadow-2xl shadow-amber-500"
-                    />
+                    <div className="h-[13rem] w-[13rem] scale-90 rounded-full border-2 border-amber-500 shadow-2xl shadow-amber-500 overflow-hidden">
+                      <img
+                        src={details.profile}
+                        alt={details.name}
+                        className="h-full w-full object-cover"
+                        style={{
+                          objectPosition: details.imagePosition || "50% 50%",
+                          transform: details.imageScale
+                            ? `scale(${details.imageScale})`
+                            : undefined,
+                          transformOrigin:
+                            details.imageOrigin || details.imagePosition || "50% 50%",
+                        }}
+                      />
+                    </div>
                   ) : (
                     <div
                       aria-label={details.name}

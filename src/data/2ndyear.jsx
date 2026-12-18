@@ -110,6 +110,9 @@ export const obj2 = [
   {
     name: "Shriyansh Mishra",
     profile: Shriyansh,
+    imagePosition: "50% 8%",
+    imageScale: 1.25,
+    imageOrigin: "50% 25%",
     domain: "App Developer",
     github: "https://github.com/shriyanshshravana",
     linkedin: "https://www.linkedin.com/in/shriyansh-mishra-a5b616382",
@@ -130,6 +133,7 @@ export const obj2 = [
   {
     name: "Sohil Mansoori",
     profile: sohil,
+    imagePosition: "50% 0%",
     domain: "Backend Developer",
     github: "https://github.com/sohilmansooribab",
     linkedin: "https://www.linkedin.com/in/sohil-mansoori2007",
@@ -160,6 +164,9 @@ export const obj2 = [
   {
     name: "Vanshika Kumari",
     profile: vanshika,
+    imagePosition: "50% 0%",
+    imageScale: 2.3,
+    imageOrigin: "27% 4%",
     domain: "Backend Developer",
     github: "https://github.com/Privan210707",
     linkedin: "https://www.linkedin.com/in/vanshika-kumari-4640ba388",
