@@ -40,6 +40,9 @@ export const obj2 = [
   {
     name: "Ashutosh Keshari",
     profile: Ashutosh,
+    imagePosition: "50% 80%",
+    imageScale: 1.5,
+    imageOrigin: "52% 82%",
     domain: "Cloud Developer",
     github: "https://github.com/Ashutosh9956",
     linkedin: "https://www.linkedin.com/in/ashutosh-keshari-31170a2b3/",
@@ -110,6 +113,9 @@ export const obj2 = [
   {
     name: "Shriyansh Mishra",
     profile: Shriyansh,
+    imagePosition: "50% 8%",
+    imageScale: 1.25,
+    imageOrigin: "50% 25%",
     domain: "App Developer",
     github: "https://github.com/shriyanshshravana",
     linkedin: "https://www.linkedin.com/in/shriyansh-mishra-a5b616382",
@@ -130,6 +136,7 @@ export const obj2 = [
   {
     name: "Sohil Mansoori",
     profile: sohil,
+    imagePosition: "50% 0%",
     domain: "Backend Developer",
     github: "https://github.com/sohilmansooribab",
     linkedin: "https://www.linkedin.com/in/sohil-mansoori2007",
@@ -160,6 +167,9 @@ export const obj2 = [
   {
     name: "Vanshika Kumari",
     profile: vanshika,
+    imagePosition: "50% 0%",
+    imageScale: 2.3,
+    imageOrigin: "27% 4%",
     domain: "Backend Developer",
     github: "https://github.com/Privan210707",
     linkedin: "https://www.linkedin.com/in/vanshika-kumari-4640ba388",
@@ -170,6 +180,9 @@ export const obj2 = [
   {
     name: "Vedika Dubey",
     profile: Vedika,
+    imagePosition: "50% 45%",
+    imageScale: 1.9,
+    imageOrigin: "37% 60%",
     domain: "ML Developer",
     github: "https://github.com/vedikadubey16-crypto",
     linkedin: "https://www.linkedin.com/in/vedika-dubey-693902385",
@@ -180,6 +193,9 @@ export const obj2 = [
   {
     name: "Vikalp Upadhyay",
     profile: vikalp,
+    imagePosition: "50% 100%",
+    imageScale: 1.18,
+    imageOrigin: "35% 70%",
     domain: "Backend Developer",
     github: "https://github.com/vik-alp007",
     linkedin: "https://www.linkedin.com/in/vik-alp007/",
