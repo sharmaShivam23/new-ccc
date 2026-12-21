@@ -1,158 +1,205 @@
-import Sarthak from "../2024-2028batchimg/Sarthakk.jpeg";
-import Anurag from "../2024-2028batchimg/AnuragGupta.png";
-import Ayush from "../2024-2028batchimg/AyushPratap.jpg";
-import Keshav from "../2024-2028batchimg/Keshavv.jpeg";
-import Love from "../2024-2028batchimg/LoveVarshney.jpg";
-import Manas from "../2024-2028batchimg/Manas.jpg";
-import Satyam from "../2024-2028batchimg/SatyamAgrawal.jpg";
-import Shubham from "../2024-2028batchimg/ShubhamPandey.jpg";
-import Suhani from "../2024-2028batchimg/Suhani.jpg";
-import Vaishnavi from "../2024-2028batchimg/VaishnaviKrishnan.jpg";
-import Arpan from "../2024-2028batchimg/Arpan.jpg";
-import Aryan from "../2024-2028batchimg/AryanSingh.jpg";
-import Shaurya from "../2024-2028batchimg/ShauryaVerma.jpg";
-import Sanjana from "../2024-2028batchimg/Sanjana.jpeg";
-
-
+import Ananya from "../2025-2029batchimg/Ananya.jpeg";
+import Anubha from "../2025-2029batchimg/ANUBHA.jpg";
+import Ashutosh from "../2025-2029batchimg/Ashutosh.jpeg";
+import Janhvi from "../2025-2029batchimg/Janhvi.jpg";
+import mayuri from "../2025-2029batchimg/mayuri.jpg";
+import muskan from "../2025-2029batchimg/muskan.jpg";
+import navya from "../2025-2029batchimg/navya.jpg";
+import Nirbhay from "../2025-2029batchimg/Nirbhay.jpg";
+import ruby from "../2025-2029batchimg/ruby.JPG";
+import Shriyansh from "../2025-2029batchimg/Shriyansh.jpg";
+import siddharth from "../2025-2029batchimg/siddharth.jpeg";
+import sohil from "../2025-2029batchimg/sohil.jpeg";
+import srishti from "../2025-2029batchimg/srishti.png";
+import tanish from "../2025-2029batchimg/tanish.jpeg";
+import vanshika from "../2025-2029batchimg/vanshika.jpeg";
+import Vedika from "../2025-2029batchimg/Vedika.jpg";
+import vikalp from "../2025-2029batchimg/vikalp.jpeg";
 
 export const obj2 = [
   {
-    name: "Anurag Gupta",
-    profile: Anurag,
+    name: "Ananya Singh",
+    profile: Ananya,
+    domain: "Designer",
+    github: "https://github.com/ananyaa7099",
+    linkedin: "https://www.linkedin.com/in/ananya-singh-a94373412",
+    instagram: "https://www.instagram.com/_aaananyasingh",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Anubha Jain",
+    profile: Anubha,
     domain: "ML Developer",
-    github: "https://github.com/AnuragGupta181",
-    linkedin: "https://www.linkedin.com/in/anurag-gupta-a54a17308",
-    instagram: "",
+    github: "https://github.com/anubha369",
+    linkedin: "https://www.linkedin.com/in/anubha-jain-b5730b27a",
+    instagram: "https://www.instagram.com/anubha_j369",
     year: "2ndyear",
     "__v": 0
   },
   {
-    name: "Arpan Tiwari",
-    profile: Arpan,
-    domain: "Backend Developer",
-    github: "https://github.com/Tiwari-Arpan",
-    linkedin: "https://www.linkedin.com/in/arpan-tiwari-69bb40328",
-    instagram: "https://www.instagram.com/at.is.here",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Aryan Singh",
-    profile: Aryan,
+    name: "Ashutosh Keshari",
+    profile: Ashutosh,
+    imagePosition: "50% 80%",
+    imageScale: 1.5,
+    imageOrigin: "52% 82%",
     domain: "Cloud Developer",
-    github: "https://github.com/asvs6634-design",
-    linkedin: "https://www.linkedin.com/in/aryan-singh-a45b4037a",
-    instagram: "https://www.instagram.com/aryansingh_1117",
+    github: "https://github.com/Ashutosh9956",
+    linkedin: "https://www.linkedin.com/in/ashutosh-keshari-31170a2b3/",
+    instagram: "https://www.instagram.com/ashutoshkeshari01/",
     year: "2ndyear",
     "__v": 0
   },
   {
-    name: "Ayush Pratap",
-    profile: Ayush,
-    domain: "ML Developer",
-    github: "https://github.com/Ayush9236",
-    linkedin: "https://www.linkedin.com/in/ayush-pratap-069845317",
-    instagram: "https://www.instagram.com/ayuusshh01",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Keshav Kumar",
-    profile: Keshav,
-    domain: "UI/UX Designer",
-    github: "https://github.com/keshav1818",
-    linkedin: "linkedin.com/in/keshav-kumar-a861a6380",
-    instagram: "https://www.instagram.com/keshav.18.17.16?igsh=Mmd4dDZlYWdvYWgz",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Love Varshney",
-    profile: Love,
-    domain: "Backend Developer",
-    github: "https://github.com/lovevarshney2007",
-    linkedin: "https://www.linkedin.com/in/love-varshney-195b21342",
-    instagram: "https://www.instagram.com/love_varshney_lv",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Manas Sharma",
-    profile: Manas,
-    domain: "Backend Developer",
-    github: "https://github.com/manas0525",
-    linkedin: "https://www.linkedin.com/in/manas-sharma-a6a01a314/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-    instagram: "https://www.instagram.com/manassharma08?igsh=MXVjZDZodjNoYmZ6ZA%3D%3D",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Sanjana",
-    profile: Sanjana,
-    domain: "UI/UX Designer",
-    github: "https://github.com/sanjana20255",
-    linkedin: "www.linkedin.com/in/sanjana-1307a4399",
-    instagram: "https://www.instagram.com/sanaaa_195",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Sarthak Sharma",
-    profile: Sarthak,
-    domain: "Frontend Developer",
-    github: "https://github.com/sarthakkaushik927",
-    linkedin: "https://www.linkedin.com/in/sarthak-sharma-323652318",
-    instagram: "https://www.instagram.com/sarthak_sharma_sk",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Satyam Agrawal",
-    profile: Satyam,
-    domain: "UI/UX Designer",
-    github: "https://github.com/Satyam2291",
-    linkedin: "https://www.linkedin.com/in/satyam-agrawal-007557316",
-    instagram: "https://www.instagram.com/satyam97907",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Shaurya Verma",
-    profile: Shaurya,
-    domain: "Frontend Developer",
-    github: "https://github.com/i-shaurya1912",
-    linkedin: "https://www.linkedin.com/in/shaurya-verma-b76493330",
-    instagram: "https://www.instagram.com/i.shauryaverma",
-    year: "2ndyear",
-    "__v": 0
-  },
-  {
-    name: "Shubham Pandey",
-    profile: Shubham,
+    name: "Janhvi Gupta",
+    profile: Janhvi,
     domain: "App Developer",
-    github: "https://github.com/shubham-pandey",
-    linkedin: "https://www.linkedin.com/in/the-shubham-pandey",
-    instagram: "https://www.instagram.com/the.shubham.pandey",
+    github: "https://github.com/Janhvi-Gupta",
+    linkedin: "https://www.linkedin.com/in/janhvi-gupta-3619a3370",
+    instagram: "https://www.instagram.com/jaaanhviiiii",
     year: "2ndyear",
     "__v": 0
   },
   {
-    name: "Suhani Dubey",
-    profile: Suhani,
-    domain: "UI/UX Designer",
-    github: "https://github.com/suhani888",
-    linkedin: "https://www.linkedin.com/in/suhani-dubey-29694731b",
-    instagram: "https://www.instagram.com/suhanidubey632",
+    name: "Mayuri Chamoli",
+    profile: mayuri,
+    domain: "Frontend Developer",
+    github: "https://github.com/mayurichamoli03-bit",
+    linkedin: "https://www.linkedin.com/in/mayuri-chamoli-5429b7391",
+    instagram: "https://www.instagram.com/mayuri._14",
     year: "2ndyear",
     "__v": 0
   },
   {
-    name: "Vaishnavi Krishnan",
-    profile: Vaishnavi,
+    name: "Muskan Gupta",
+    profile: muskan,
+    domain: "Frontend Developer",
+    github: "https://github.com/muskanji1007-lang",
+    linkedin: "https://www.linkedin.com/in/muskan-gupta-305525383",
+    instagram: "https://www.instagram.com/__muskan_gupta__10",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Navya Chawla",
+    profile: navya,
+    domain: "Frontend Developer",
+    github: "https://github.com/Navya-Chawla18",
+    linkedin: "https://www.linkedin.com/in/navya-chawla-7825253b2",
+    instagram: "https://www.instagram.com/nuv.yeahhh_",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Nirbhay Gautam",
+    profile: Nirbhay,
+    domain: "Designer",
+    github: "https://github.com/nirbhay-gautam",
+    linkedin: "https://www.linkedin.com/in/nirbhay-gautam-002bb0356",
+    instagram: "https://www.instagram.com/10.nirbhaygautam",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Ruby Maurya",
+    profile: ruby,
+    domain: "Designer",
+    github: "https://github.com/Maurya-ruby12345",
+    linkedin: "https://www.linkedin.com/in/ruby-ruby-57863b3b5",
+    instagram: "https://www.instagram.com/whereis_ruby",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Shriyansh Mishra",
+    profile: Shriyansh,
+    imagePosition: "50% 8%",
+    imageScale: 1.25,
+    imageOrigin: "50% 25%",
+    domain: "App Developer",
+    github: "https://github.com/shriyanshshravana",
+    linkedin: "https://www.linkedin.com/in/shriyansh-mishra-a5b616382",
+    instagram: "https://www.instagram.com/shriyansh_mishra__",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Siddharth",
+    profile: siddharth,
+    domain: "Backend Developer",
+    github: "https://github.com/Siddharth01-tech",
+    linkedin: "https://www.linkedin.com/in/siddharth-b5b2a4386/",
+    instagram: "https://www.instagram.com/sidd.rajputt",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Sohil Mansoori",
+    profile: sohil,
+    imagePosition: "50% 0%",
+    domain: "Backend Developer",
+    github: "https://github.com/sohilmansooribab",
+    linkedin: "https://www.linkedin.com/in/sohil-mansoori2007",
+    instagram: "https://www.instagram.com/sohil_mansoorii_00",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Srishti Singh",
+    profile: srishti,
     domain: "Cloud Developer",
-    github: "https://github.com/vaikri5020",
-    linkedin: "https://www.linkedin.com/in/vaishnavi-krishnan-918587321",
-    instagram: "https://www.instagram.com/superinovani",
+    github: "https://github.com/1767srishtisingh-web",
+    linkedin: "https://www.linkedin.com/in/srishti-singh-3738b9387",
+    instagram: "https://www.instagram.com/srishtiiiisingh_",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Tanish Kumar",
+    profile: tanish,
+    domain: "ML Developer",
+    github: "https://github.com/Tanish-o9",
+    linkedin: "https://www.linkedin.com/in/tanish-kumar-61553b385",
+    instagram: "https://www.instagram.com/tanish.o0",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Vanshika Kumari",
+    profile: vanshika,
+    imagePosition: "50% 0%",
+    imageScale: 2.3,
+    imageOrigin: "27% 4%",
+    domain: "Backend Developer",
+    github: "https://github.com/Privan210707",
+    linkedin: "https://www.linkedin.com/in/vanshika-kumari-4640ba388",
+    instagram: "https://www.instagram.com/vanshika_210707",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Vedika Dubey",
+    profile: Vedika,
+    imagePosition: "50% 45%",
+    imageScale: 1.9,
+    imageOrigin: "37% 60%",
+    domain: "ML Developer",
+    github: "https://github.com/vedikadubey16-crypto",
+    linkedin: "https://www.linkedin.com/in/vedika-dubey-693902385",
+    instagram: "https://www.instagram.com/vedika.dubey_",
+    year: "2ndyear",
+    "__v": 0
+  },
+  {
+    name: "Vikalp Upadhyay",
+    profile: vikalp,
+    imagePosition: "50% 100%",
+    imageScale: 1.18,
+    imageOrigin: "35% 70%",
+    domain: "Backend Developer",
+    github: "https://github.com/vik-alp007",
+    linkedin: "https://www.linkedin.com/in/vik-alp007/",
+    instagram: "https://www.instagram.com/vik.alp007",
     year: "2ndyear",
     "__v": 0
   }
